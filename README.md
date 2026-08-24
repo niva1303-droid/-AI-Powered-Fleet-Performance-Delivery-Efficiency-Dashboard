@@ -55,26 +55,21 @@ Used to monitor changes in fuel efficiency over time and identify performance tr
 
 The dashboard includes KPI cards for:
 
-Average Maintanence Cost
+✔️ Average Maintanence Cost
 
-Average Cost per km
+✔️ Average Cost per km
 
-Overall Fuel Efficiency
+✔️ Overall Fuel Efficiency
 
 **<u/>Pie Chart = Vehicle Type vs Average Maintenance Cost**
 
 Used to compare the average maintenance cost associated with different vehicle types.
 
+**<u/>Donut Chart = Number of Trips by Delivery Status**
+
+Used to identify the overall delivery performance of the fleet at a glance.
+
 ### 🤖 4. AI-Powered Visuals
-**Q&A Visual**
-
-The Q&A visual allows users to ask natural-language questions about the data.
-
-Example prompt:
-
-Average Cost per km by vehicle type?
-
-This provides an interactive way to explore the dataset without manually creating every visual.
 
 **Decomposition Tree**
 
@@ -90,56 +85,48 @@ This enables users to drill down into the major factors contributing to cost per
 
 The dashboard is designed to answer questions such as:
 
-Which destinations have the best on-time delivery performance?
+☑️ Which destinations have the best on-time delivery performance?
 
-How does fuel efficiency change over time?
+☑️ How does fuel efficiency change over time?
 
-Which vehicle types have higher maintenance costs?
+☑️ Which vehicle types have higher maintenance costs?
 
-What is the average cost per kilometer?
+☑️ What is the average cost per kilometer?
 
-Which factors influence delivery status?
+☑️ What are the main drivers of fleet operating costs?
 
-What are the main drivers of fleet operating costs?
-
-###💡 Business Value
+### 💡Business Value
 
 The dashboard can help fleet managers and operations teams:
 
-Monitor delivery performance.
+❇️ Monitor delivery performance.
 
-Identify fuel efficiency trends.
+❇️ Identify fuel efficiency trends.
 
-Control maintenance expenses.
+❇️ Control maintenance expenses.
 
-Compare vehicle performance.
+❇️ Compare vehicle performance.
 
-Identify cost drivers.
+❇️ Investigate factors affecting delivery delays.
 
-Investigate factors affecting delivery delays.
+❇️ Support data-driven fleet management decisions.
 
-Support data-driven fleet management decisions.
-
-###📂 Project Structure
+### 📂 Project Structure
+```text
 AI-Powered-Fleet-Performance/
 │
 ├── README.md
 ├── AI-Powered Fleet Performance & Delivery Efficiency Dashboard.pbix
 └── screenshots/
     └── dashboard.png
+```
 
-###🚀 How to Use
-
-Download the .pbix file.
-
-Open it using Microsoft Power BI Desktop.
-
-Review the dashboard pages and interact with the available filters and visuals.
-
-Use the Q&A, Key Influencers, and Decomposition Tree visuals to perform further analysis.
-
-###✅ Conclusion
+### ✅ Conclusion
 
 The AI-Powered Fleet Performance & Delivery Efficiency Dashboard demonstrates how Power BI can combine data preparation, data modeling, DAX calculations, visualization, and AI-powered analytics to transform fleet and delivery data into actionable business insights.
 
 This project showcases practical skills in Power BI, Power Query, DAX, data modeling, KPI development, and business-focused data analysis.
+
+<img width="1332" height="751" alt="image" src="https://github.com/user-attachments/assets/fc08e33f-a66c-44e3-b124-01077ff201eb" />
+
+
